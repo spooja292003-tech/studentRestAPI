@@ -1,0 +1,4 @@
+model\Student.class
+com\example\studentrestAPI\App.class
+service\StudentService.class
+controller\StudentController.class
